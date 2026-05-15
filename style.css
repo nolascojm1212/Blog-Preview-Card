@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+:root {
+  --Yellow-color: hsl(47, 88%, 63%);
+  --White-color: hsl(0, 0%, 100%);
+  --Gray-color--500: hsl(0, 0%, 42%);
+  --Gray-color--950: hsl(0, 0%, 7%);
+  --Text-1: 1.5rem;
+  --Text-2: 1rem;
+  --Text-3: 0.9rem;
+  --Line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  background-color: var(--Yellow-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 384px;
+  height: 522px;
+  background-color: var(--White-color);
+  border-radius: 20px;
+  padding: var(--Text-1);
+  filter: drop-shadow(8px 8px 0 #000000);
+}
+
+.container-img img {
+  border-radius: 10px;
+  margin-bottom: 24px;
+  width: 336px;
+}
+
+.content a {
+  background-color: var(--Yellow-color);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: var(--Text-3);
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--Gray-color--950);
+}
+
+.content .date {
+  color: var(--Gray-color--950);
+  font-size: var(--Text-3);
+  margin: 15px 0;
+}
+
+.content h1 {
+  font-size: var(--Text-1);
+  color: var(--Gray-color--950);
+}
+
+.content h1:hover{
+    color: var(--Yellow-color);
+}
+
+.description {
+  color: var(--Gray-color--500);
+  font-size: var(--Text-2);
+  margin-top: 12px;
+  line-height: var(--Line-height);
+}
+
+.author-container {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-container img {
+  width: 32px;
+}
+
+.author-container p {
+  color: var(--Gray-color--950);
+  font-size: var(--Text-3);
+  font-weight: bold;
+}
+
+@media  screen and (max-width:540px) {
+    .container{
+        width: 327px;
+        height: 501px;
+    }
+
+    .container-img img{
+        width: 327px;
+    }
+
+    .content h1{
+        font-size: 1.25rem;
+    }
+
+    .content .date{
+        font-size: 0.8rem;
+    }
+
+    .content .description{
+        font-size: var(--Text-3);
+    }
+}
